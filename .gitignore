@@ -1,3 +1,4 @@
 .vite/
 vue-vite/node_modules/
 vue-vite/dist/
+._*
